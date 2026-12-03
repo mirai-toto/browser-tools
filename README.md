@@ -32,6 +32,22 @@ both clients: Playwright on Linux, and Playwright plus Chrome on WSL.
 
 ## Check and repair
 
+For AI-assisted browser selection, safe sharing, and troubleshooting, use the
+[browser-tools skill](skills/browser-tools/SKILL.md). This README remains the
+setup reference; the skill contains the agent workflow, not private browser data.
+
+Install the skill separately by linking `skills/browser-tools` into your client's
+skill directory (`~/.claude/skills` or `~/.config/opencode/skills`), leaving any
+existing conflicting entry untouched. The browser installer does not install
+the skill. OpenCode can alternatively use this HTTP skills catalog:
+
+```text
+https://raw.githubusercontent.com/mirai-toto/browser-tools/main/skills/
+```
+
+When skill files change, increment their version in `skills/index.json` so
+HTTP-catalog clients refresh the cached copy.
+
 ```sh
 btools test                       # Test against a local page
 btools test https://opencode.ai   # Optional external site

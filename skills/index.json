@@ -1,0 +1,9 @@
+{
+  "skills": [
+    {
+      "name": "browser-tools",
+      "version": "1",
+      "files": ["SKILL.md"]
+    }
+  ]
+}
