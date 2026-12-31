@@ -10,7 +10,7 @@
     "test": "node tests/smoke-test.ts && bash tests/install.sh"
   },
   "dependencies": {
-    "@playwright/mcp": "0.0.83",
-    "playwright": "1.64.0-alpha-1790635538000"
+    "@playwright/mcp": "0.0.88",
+    "playwright": "1.67.0-alpha-2026-12-17"
   }
 }

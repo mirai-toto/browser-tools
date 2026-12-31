@@ -7,4 +7,4 @@ unset PLAYWRIGHT_MCP_EXTENSION_TOKEN
 cd "$chrome_root"
 exec "$chrome_root/runtime/node-${version}.exe" \
   "${windows_root}\\node_modules\\@playwright\\mcp\\cli.js" \
-  --extension --browser chrome --output-dir "${windows_root}\\output"
+  --extension --no-tab-group --browser chrome --output-dir "${windows_root}\\output"

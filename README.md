@@ -77,6 +77,9 @@ tabs you need:** the agent can read private content and act as your logged-in
 account, and page content may reach your model provider. Disconnect in the
 extension when finished.
 
+The launcher does not create Playwright tab groups. Shared tabs stay where they
+are, and manual approval is still required.
+
 Do not set `PLAYWRIGHT_MCP_EXTENSION_TOKEN`; it bypasses approval. The launcher
 unsets it to retain manual approval. Chrome setup installs a verified, pinned
 portable Windows Node.js and locked MCP packages in
